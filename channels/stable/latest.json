@@ -1,0 +1,10 @@
+{
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "packageId": "com.grazi.nailgrid",
+  "downloadUrl": "https://github.com/marcosribeiroemp-ctrl/nail-grid-releases/releases/download/stable-v1.0.0-1/nail-grid-stable-1.apk",
+  "sha256": "33a4f204a9ab1cfc4bc7fa1be973355fd181cc0ba333ac85000b14e39c488021",
+  "sizeBytes": 3410469,
+  "releaseNotes": "Primeira versão estável do Nail Grid. Inclui Biblioteca, estrutura inicial do Editor, uso offline e atualizações pelo aplicativo.",
+  "publishedAt": "2026-11-29T18:11:43Z"
+}
