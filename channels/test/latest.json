@@ -1,0 +1,10 @@
+{
+  "versionName": "1.0.0",
+  "versionCode": 100001,
+  "packageId": "com.grazi.nailgrid",
+  "downloadUrl": "https://github.com/marcosribeiroemp-ctrl/nail-grid-releases/releases/download/test-v1.0.0-100001/nail-grid-test-100001.apk",
+  "sha256": "be8e042536b1fc676a7d435ac17d03a8972e5122567c5ed2b894ca1079fadd04",
+  "sizeBytes": 3410469,
+  "releaseNotes": "Versão base para validar instalação, uso offline e atualização do canal de testes.",
+  "publishedAt": "2026-11-29T17:26:14Z"
+}
