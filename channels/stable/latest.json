@@ -1,10 +1,10 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 2,
+  "versionName": "1.2.0",
+  "versionCode": 3,
   "packageId": "com.grazi.nailgrid",
-  "downloadUrl": "https://github.com/marcosribeiroemp-ctrl/nail-grid-releases/releases/download/stable-v1.1.0-2/nail-grid-stable-2.apk",
-  "sha256": "109a7791edc117ce7ca09556f8f12ccc0ce4ce8d13e1e2bbfff6d42432601153",
-  "sizeBytes": 3455624,
-  "releaseNotes": "Editor interativo offline com importação de imagens, malha geométrica oficial, camadas independentes, pinça e rotação, ajustes de precisão e histórico.",
-  "publishedAt": "2026-11-29T22:11:55Z"
+  "downloadUrl": "https://github.com/marcosribeiroemp-ctrl/nail-grid-releases/releases/download/stable-v1.2.0-3/nail-grid-stable-3.apk",
+  "sha256": "f062a94abe0cf1653611563648a5ea2476f56539ec249db55020bedddcd441cb",
+  "sizeBytes": 3476196,
+  "releaseNotes": "Biblioteca offline com projetos e pastas, salvamento automático de rascunhos e exportação PNG com galeria e compartilhamento.",
+  "publishedAt": "2026-11-30T13:48:17Z"
 }
